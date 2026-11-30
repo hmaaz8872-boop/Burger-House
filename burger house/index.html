@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Burger House</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <a class="logo" href="#home">
+            <h1>Burger <span>House</span></h1>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+
+        <div class="links" id="navLinks">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#offers">Offers</a>
+            <a href="#menu">Menu</a>
+            <a href="#contact">Contact</a>
+        </div>
+
+        <button class="cart-button" id="cartButton" type="button">
+            Cart <span id="cartCount">0</span>
+        </button>
+    </nav>
+
+    <main>
+        <section class="banner" id="home">
+            <div class="banner-content">
+                <p class="eyebrow">Fresh. Hot. Delicious.</p>
+                <h1>Delicious Burgers<br><span>Fresh &amp; Tasty.</span></h1>
+                <ul>
+                    <li>Good Food</li>
+                    <li>Great Mood</li>
+                </ul>
+                <a class="main-button" href="#menu">Explore Menu</a>
+            </div>
+        </section>
+
+        <section class="menu-section" id="menu">
+            <div class="menu-heading">
+                <p class="eyebrow">Choose your favourite</p>
+                <h1>Our <span>Menu</span></h1>
+                <p>Freshly made burgers for every craving.</p>
+            </div>
+
+            <div class="menu-filters">
+                <button class="filter-button active" data-category="all" type="button">All</button>
+                <button class="filter-button" data-category="beef" type="button">Beef</button>
+                <button class="filter-button" data-category="chicken" type="button">Chicken</button>
+            </div>
+
+            <div class="food-grid">
+                <article class="food-card" data-category="beef">
+                    <span class="food-tag">Popular</span>
+                    <img src="./images/burger 1.png" alt="Classic Burger">
+                    <h3>Classic Burger</h3>
+                    <p>Beef patty, fresh salad and house sauce.</p>
+                    <div class="food-bottom">
+                        <strong>Rs. 499</strong>
+                        <button class="add-button" type="button" data-name="Classic Burger" data-price="499">Add +</button>
+                    </div>
+                </article>
+
+                <article class="food-card" data-category="beef">
+                    <span class="food-tag">Cheesy</span>
+                    <img src="./images/burger 2.png" alt="Cheese Burger">
+                    <h3>Cheese Burger</h3>
+                    <p>Juicy beef, cheese and crispy onions.</p>
+                    <div class="food-bottom">
+                        <strong>Rs. 599</strong>
+                        <button class="add-button" type="button" data-name="Cheese Burger" data-price="599">Add +</button>
+                    </div>
+                </article>
+
+                <article class="food-card" data-category="chicken">
+                    <span class="food-tag">Crunchy</span>
+                    <img src="./images/burger 3.png" alt="Chicken Burger">
+                    <h3>Chicken Burger</h3>
+                    <p>Crispy chicken, lettuce and creamy mayo.</p>
+                    <div class="food-bottom">
+                        <strong>Rs. 550</strong>
+                        <button class="add-button" type="button" data-name="Chicken Burger" data-price="550">Add +</button>
+                    </div>
+                </article>
+
+                <article class="food-card" data-category="beef">
+                    <span class="food-tag">Smoky</span>
+                    <img src="./images/burger 4.png" alt="BBQ Burger">
+                    <h3>BBQ Burger</h3>
+                    <p>Grilled beef, smoky BBQ sauce and cheese.</p>
+                    <div class="food-bottom">
+                        <strong>Rs. 570</strong>
+                        <button class="add-button" type="button" data-name="BBQ Burger" data-price="570">Add +</button>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="offers" id="offers">
+            <div class="offer-box">
+                <p>Special Offer</p>
+                <h2>Family Combo</h2>
+                <span>2 Burgers + 2 Drinks</span>
+                <strong>Rs. 1,299</strong>
+                <button class="offer-button" type="button" data-name="Family Combo" data-price="1299">Order Combo</button>
+            </div>
+        </section>
+
+        <section class="about" id="about">
+            <div class="about-image">
+                <img src="./images/banner.png" alt="Burger House restaurant">
+            </div>
+
+            <div class="about-content">
+                <p class="eyebrow">Our story</p>
+                <h1>About <span>Us</span></h1>
+                <p>At Burger House, we serve the best burgers made with fresh ingredients and special recipes. Our mission is to bring happiness in every bite!</p>
+
+                <div class="about-boxes">
+                    <div class="about-box"><strong>Fresh Ingredients</strong></div>
+                    <div class="about-box"><strong>Expert Chefs</strong></div>
+                    <div class="about-box"><strong>Happy Customers</strong></div>
+                </div>
+
+                <a class="learn-more" href="#menu">Learn More <span>&#10140;</span></a>
+            </div>
+        </section>
+    </main>
+
+    <footer id="contact">
+        <div class="footer-brand">
+            <h2>Burger <span>House</span></h2>
+            <p>Eat Good, Feel Good!</p>
+        </div>
+
+        <div class="footer-links">
+            <h3>Quick Links</h3>
+            <div class="footer-nav">
+                <a href="#home">Home</a>
+                <a href="#menu">Menu</a>
+                <a href="#about">About</a>
+                <a href="#offers">Offers</a>
+            </div>
+        </div>
+
+        <div class="footer-social">
+            <h3>Follow Us</h3>
+            <div class="social-icons">
+                <a href="#" aria-label="Facebook">f</a>
+                <a href="#" aria-label="Instagram">I</a>
+                <a href="#" aria-label="YouTube">Y</a>
+            </div>
+        </div>
+
+        <p class="copyright">&copy; 2026 Burger House.<br>All rights reserved.</p>
+    </footer>
+
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <aside class="cart-panel" id="cartPanel">
+        <div class="cart-header">
+            <h2>Your Cart</h2>
+            <button id="closeCart" type="button" aria-label="Close cart">&times;</button>
+        </div>
+        <div class="cart-items" id="cartItems"></div>
+        <div class="cart-footer">
+            <div class="cart-total"><span>Total</span><strong id="cartTotal">Rs. 0</strong></div>
+            <button class="checkout-button" id="checkoutButton" type="button">Checkout</button>
+        </div>
+    </aside>
+
+    <div class="toast" id="toast">Added to cart</div>
+    <script src="script.js"></script>
+</body>
+</html>
